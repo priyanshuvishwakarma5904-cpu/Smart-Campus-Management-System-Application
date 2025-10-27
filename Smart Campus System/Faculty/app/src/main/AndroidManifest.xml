@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.aniketjain.weatherapp">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <application
+        android:name="com.example.collegefaculty.MyApplication"
+        android:allowBackup="true"
+        android:hardwareAccelerated="true"
+        android:icon="@drawable/smartcampuslogo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/smartcampuslogo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.WeatherApp">
+        <activity
+            android:name="com.example.collegefaculty.ChatActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.collegefaculty.MainScreen"
+            android:exported="false" />
+        <activity
+            android:name="com.example.collegefaculty.ResetPassword"
+            android:exported="false" />
+        <activity
+            android:name="com.example.collegefaculty.Register"
+            android:exported="false" />
+        <activity
+            android:name="com.example.collegefaculty.LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.collegefaculty.SplashScreen"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateAlwaysHidden"
+            tools:ignore="LockedOrientationActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

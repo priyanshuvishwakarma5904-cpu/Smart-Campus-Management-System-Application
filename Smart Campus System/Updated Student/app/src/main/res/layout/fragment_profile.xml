@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context="com.example.collegestudent.ProfileFragment">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="30dp">
+
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="?attr/actionBarSize"
+                android:background="@color/colorPrimaryLite"
+                android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+                android:elevation="4dp"
+                android:visibility="gone"
+                app:popupTheme="@style/Theme.AppCompat.Light" />
+
+            <!-- Profile Image and Name -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:gravity="center"
+                android:background="@color/colorPrimaryDark">
+
+                <de.hdodenhof.circleimageview.CircleImageView
+                    android:id="@+id/imgvi"
+                    android:layout_width="150dp"
+                    android:layout_height="150dp"
+                    android:layout_marginTop="32dp"
+                    android:layout_marginBottom="24dp"
+                    android:src="@drawable/profile_nav_logo"
+                    app:civ_border_width="2dp"
+                    app:civ_border_color="@android:color/white" />
+
+                <TextView
+                    android:id="@+id/editname"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Change Default Name"
+                    android:textColor="@android:color/white"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/dm_sans"
+                    android:gravity="center"
+                    android:layout_marginBottom="10dp" />
+            </LinearLayout>
+
+            <!-- Profile Info Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <!-- Email -->
+                <TextView
+                    android:id="@+id/tvemail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Email"
+                    android:textColor="#000000"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/acme"
+                    android:layout_marginBottom="6dp" />
+
+                <TextView
+                    android:id="@+id/textemail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Change Default Email address"
+                    android:textColor="#000000"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/dm_sans" />
+
+                <!-- Phone -->
+                <TextView
+                    android:id="@+id/tvphone"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Mobile No."
+                    android:textColor="#000000"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/acme"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="6dp" />
+
+                <TextView
+                    android:id="@+id/editphone"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Change Default Phone Number"
+                    android:textColor="#000000"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/dm_sans" />
+
+                <!-- Gender -->
+                <TextView
+                    android:id="@+id/tvgender"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Gender"
+                    android:textColor="#000000"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/acme"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="6dp" />
+
+                <TextView
+                    android:id="@+id/textgender"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Not Set"
+                    android:textColor="#000000"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/dm_sans" />
+
+                <!-- Branch -->
+                <TextView
+                    android:id="@+id/tvbranch"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Branch"
+                    android:textColor="#000000"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/acme"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="6dp" />
+
+                <TextView
+                    android:id="@+id/textbranch"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Not Set"
+                    android:textColor="#000000"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/dm_sans" />
+
+                <!-- Year -->
+                <TextView
+                    android:id="@+id/tvyear"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Year"
+                    android:textColor="#000000"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/acme"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="6dp" />
+
+                <TextView
+                    android:id="@+id/textyear"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Not Set"
+                    android:textColor="#000000"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/dm_sans" />
+
+                <!-- Update Button -->
+                <Button
+                    android:id="@+id/edit_profile"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="30dp"
+                    android:layout_marginBottom="20dp"
+                    android:background="@drawable/btn_design_myaccount"
+                    android:text="Update"
+                    android:textColor="@android:color/white"
+                    android:textSize="16sp"
+                    android:visibility="gone" />
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

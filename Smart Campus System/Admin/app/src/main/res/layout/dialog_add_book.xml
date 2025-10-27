@@ -1,0 +1,74 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Book Name -->
+        <EditText
+            android:id="@+id/edtBookName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Book Name"
+            android:inputType="textCapSentences" />
+
+        <!-- Book Info -->
+        <EditText
+            android:id="@+id/edtBookInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Book Info"
+            android:layout_marginTop="12dp"
+            android:inputType="textMultiLine" />
+
+        <!-- Category Spinner -->
+        <Spinner
+            android:id="@+id/bookCategorySpinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:spinnerMode="dropdown" />
+
+        <!-- Availability Switch -->
+        <Switch
+            android:id="@+id/bookAvailabilitySwitch"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Available"
+            android:layout_marginTop="12dp" />
+
+        <!-- Book Preview Image -->
+        <ImageView
+            android:id="@+id/bookPreviewImage"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:scaleType="centerCrop"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/stroked" />
+
+        <!-- Select Image Button -->
+        <Button
+            android:id="@+id/btnSelectBookImage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Book Image"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/colorPrimary"
+            android:textColor="@android:color/white" />
+
+        <!-- Save Book Button -->
+        <Button
+            android:id="@+id/btnSaveBook"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="@color/colorPrimaryDark"
+            android:textColor="@android:color/white" />
+
+    </LinearLayout>
+</ScrollView>
